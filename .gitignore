@@ -1,0 +1,10 @@
+# Session cookies & local config (NEVER commit)
+textnow-auth-cookie.txt
+textnow-cookie.txt
+textnow-cookies.json
+server-config.json
+
+# Built binaries
+/textnow-api
+/textnow-api.exe
+*.exe~
